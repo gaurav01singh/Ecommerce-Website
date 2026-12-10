@@ -1,0 +1,1899 @@
+{
+  "generatedAt": "2026-12-10T11:12:12.066Z",
+  "settings": {
+    "siteName": "Shopy",
+    "logo": "resources/Media/vendor-logo-1.webp",
+    "favicon": "resources/Media/Favicon.png"
+  },
+  "slides": [
+    {
+      "title": "New Season Tech & Lifestyle",
+      "image": "resources/Media/homev9-slider01.webp",
+      "link": "/products?category=smartphones"
+    },
+    {
+      "title": "Trending Collections 2026",
+      "image": "resources/Media/homev3-slider1.webp",
+      "link": "/products"
+    },
+    {
+      "title": "Mega Deals & Flash Offers",
+      "image": "resources/Media/Main-banner1.jpg",
+      "link": "/products"
+    },
+    {
+      "title": "Upgrade Your Everyday",
+      "image": "resources/Media/hero_banner_bg.jpg",
+      "link": "/products?category=laptops"
+    }
+  ],
+  "banners": {
+    "primary": [
+      {
+        "title": "Featured Collection",
+        "image": "resources/Media/sub-banner1.jpg",
+        "link": "/products"
+      },
+      {
+        "title": "Best Sellers",
+        "image": "resources/Media/sub-banner2.jpg",
+        "link": "/products"
+      }
+    ],
+    "secondary": [
+      {
+        "title": "New Arrivals",
+        "image": "resources/Media/sub-banner03.jpg",
+        "link": "/products"
+      },
+      {
+        "title": "Tech Deals",
+        "image": "resources/Media/sub-banner4.jpg",
+        "link": "/products?category=laptops"
+      },
+      {
+        "title": "Lifestyle Picks",
+        "image": "resources/Media/sub-banner5.jpg",
+        "link": "/products?category=home-decoration"
+      }
+    ]
+  },
+  "blogs": [
+    {
+      "title": "How to Choose the Right Flagship Smartphone in 2026",
+      "slug": "choose-right-flagship-smartphone-2026",
+      "image": "resources/Media/pic-2-1.jpg",
+      "excerpt": "A practical buying guide comparing camera sensors, battery life, and display tech."
+    },
+    {
+      "title": "Minimalist Home & Workspace Setup Essentials",
+      "slug": "minimalist-home-workspace-setup",
+      "image": "resources/Media/pic-4-1.jpg",
+      "excerpt": "Curated decor, lighting, and ergonomic accessories for a cleaner daily routine."
+    },
+    {
+      "title": "Inside Our Quality & Sourcing Standards",
+      "slug": "inside-our-quality-sourcing-standards",
+      "image": "resources/Media/w-about-us1-img-1-opt.jpg",
+      "excerpt": "How we vet brands, test durability, and ensure fast, reliable delivery."
+    }
+  ],
+  "categories": [
+    {
+      "name": "Beauty",
+      "slug": "beauty",
+      "image": "resources/Media/Categories/homev3-beauty.webp",
+      "source": "local"
+    },
+    {
+      "name": "Fragrances",
+      "slug": "fragrances",
+      "image": "resources/Media/Categories/homev3-beauty.webp",
+      "source": "local"
+    },
+    {
+      "name": "Furniture",
+      "slug": "furniture",
+      "image": "resources/Media/Categories/homev2-homegarden.webp",
+      "source": "local"
+    },
+    {
+      "name": "Groceries",
+      "slug": "groceries",
+      "image": "resources/Media/Categories/groceries.webp",
+      "source": "dummyjson"
+    },
+    {
+      "name": "Home Decoration",
+      "slug": "home-decoration",
+      "image": "resources/Media/Categories/homev3-homegarden.webp",
+      "source": "local"
+    },
+    {
+      "name": "Kitchen Accessories",
+      "slug": "kitchen-accessories",
+      "image": "resources/Media/Categories/homev4-25-off-small-Appliances.webp",
+      "source": "local"
+    },
+    {
+      "name": "Laptops",
+      "slug": "laptops",
+      "image": "resources/Media/Categories/homev9-laptops.webp",
+      "source": "local"
+    },
+    {
+      "name": "Mens Shirts",
+      "slug": "mens-shirts",
+      "image": "resources/Media/Categories/mens-shirts.webp",
+      "source": "dummyjson"
+    },
+    {
+      "name": "Mens Shoes",
+      "slug": "mens-shoes",
+      "image": "resources/Media/Categories/homev4-Up-to-10-off-shoes.webp",
+      "source": "local"
+    },
+    {
+      "name": "Mens Watches",
+      "slug": "mens-watches",
+      "image": "resources/Media/Categories/homev9-wearabletech.webp",
+      "source": "local"
+    },
+    {
+      "name": "Mobile Accessories",
+      "slug": "mobile-accessories",
+      "image": "resources/Media/Categories/homev9-accessories.webp",
+      "source": "local"
+    },
+    {
+      "name": "Motorcycle",
+      "slug": "motorcycle",
+      "image": "resources/Media/Categories/motorcycle.webp",
+      "source": "dummyjson"
+    },
+    {
+      "name": "Skin Care",
+      "slug": "skin-care",
+      "image": "resources/Media/Categories/homev3-beauty.webp",
+      "source": "local"
+    },
+    {
+      "name": "Smartphones",
+      "slug": "smartphones",
+      "image": "resources/Media/Categories/homev9-cellphones.webp",
+      "source": "local"
+    },
+    {
+      "name": "Sports Accessories",
+      "slug": "sports-accessories",
+      "image": "resources/Media/Categories/homev3-sports.webp",
+      "source": "local"
+    },
+    {
+      "name": "Sunglasses",
+      "slug": "sunglasses",
+      "image": "resources/Media/Categories/sunglasses.webp",
+      "source": "dummyjson"
+    },
+    {
+      "name": "Tablets",
+      "slug": "tablets",
+      "image": "resources/Media/Categories/homev9-ipadtablets.webp",
+      "source": "local"
+    },
+    {
+      "name": "Tops",
+      "slug": "tops",
+      "image": "resources/Media/Categories/homev2-fashion.webp",
+      "source": "local"
+    },
+    {
+      "name": "Vehicle",
+      "slug": "vehicle",
+      "image": "resources/Media/Categories/vehicle.webp",
+      "source": "dummyjson"
+    },
+    {
+      "name": "Womens Bags",
+      "slug": "womens-bags",
+      "image": "resources/Media/Categories/womens-bags.webp",
+      "source": "dummyjson"
+    },
+    {
+      "name": "Womens Dresses",
+      "slug": "womens-dresses",
+      "image": "resources/Media/Categories/homev3-fashion.webp",
+      "source": "local"
+    },
+    {
+      "name": "Womens Jewellery",
+      "slug": "womens-jewellery",
+      "image": "resources/Media/Categories/homev3-jewelry.webp",
+      "source": "local"
+    },
+    {
+      "name": "Womens Shoes",
+      "slug": "womens-shoes",
+      "image": "resources/Media/Categories/homev4-Up-to-10-off-shoes.webp",
+      "source": "local"
+    },
+    {
+      "name": "Womens Watches",
+      "slug": "womens-watches",
+      "image": "resources/Media/Categories/homev9-wearabletech.webp",
+      "source": "local"
+    }
+  ],
+  "products": [
+    {
+      "title": "iPhone 14 Pro",
+      "slug": "iphone-14-pro",
+      "category": "smartphones",
+      "price": 999,
+      "oldPrice": 1099,
+      "stock": 25,
+      "rating": 4.8,
+      "isPopular": true,
+      "description": "Apple iPhone 14 Pro with Dynamic Island, 48MP Main camera, and A16 Bionic chip.",
+      "sizes": [
+        "128GB",
+        "256GB",
+        "512GB"
+      ],
+      "images": [
+        "resources/Media/iphone-14-pro-1.jpg.webp",
+        "resources/Media/iphone-14-pro-2.jpg.webp",
+        "resources/Media/iphone-14-pro-3.jpg.webp",
+        "resources/Media/iphone-14-pro-4.jpg.webp"
+      ]
+    },
+    {
+      "title": "Essence Mascara Lash Princess",
+      "slug": "essence-mascara-lash-princess",
+      "category": "beauty",
+      "price": 9.99,
+      "oldPrice": 11,
+      "stock": 99,
+      "rating": 2.56,
+      "isPopular": false,
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/beauty/essence-mascara-lash-princess-1.webp"
+      ]
+    },
+    {
+      "title": "Eyeshadow Palette with Mirror",
+      "slug": "eyeshadow-palette-with-mirror",
+      "category": "beauty",
+      "price": 19.99,
+      "oldPrice": 24,
+      "stock": 34,
+      "rating": 2.86,
+      "isPopular": false,
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/beauty/eyeshadow-palette-with-mirror-1.webp"
+      ]
+    },
+    {
+      "title": "Powder Canister",
+      "slug": "powder-canister",
+      "category": "beauty",
+      "price": 14.99,
+      "oldPrice": 17,
+      "stock": 89,
+      "rating": 4.64,
+      "isPopular": true,
+      "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/beauty/powder-canister-1.webp"
+      ]
+    },
+    {
+      "title": "Red Lipstick",
+      "slug": "red-lipstick",
+      "category": "beauty",
+      "price": 12.99,
+      "oldPrice": 15,
+      "stock": 91,
+      "rating": 4.36,
+      "isPopular": true,
+      "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/beauty/red-lipstick-1.webp"
+      ]
+    },
+    {
+      "title": "Calvin Klein CK One",
+      "slug": "calvin-klein-ck-one",
+      "category": "fragrances",
+      "price": 49.99,
+      "oldPrice": 51,
+      "stock": 29,
+      "rating": 4.37,
+      "isPopular": true,
+      "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/fragrances/calvin-klein-ck-one-1.webp",
+        "resources/Media/Products/fragrances/calvin-klein-ck-one-2.webp",
+        "resources/Media/Products/fragrances/calvin-klein-ck-one-3.webp"
+      ]
+    },
+    {
+      "title": "Chanel Coco Noir Eau De",
+      "slug": "chanel-coco-noir-eau-de",
+      "category": "fragrances",
+      "price": 129.99,
+      "oldPrice": 156,
+      "stock": 58,
+      "rating": 4.26,
+      "isPopular": false,
+      "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/fragrances/chanel-coco-noir-eau-de-1.webp",
+        "resources/Media/Products/fragrances/chanel-coco-noir-eau-de-2.webp",
+        "resources/Media/Products/fragrances/chanel-coco-noir-eau-de-3.webp"
+      ]
+    },
+    {
+      "title": "Dior J'adore",
+      "slug": "dior-j-adore",
+      "category": "fragrances",
+      "price": 89.99,
+      "oldPrice": 106,
+      "stock": 98,
+      "rating": 3.8,
+      "isPopular": false,
+      "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/fragrances/dior-j-adore-1.webp",
+        "resources/Media/Products/fragrances/dior-j-adore-2.webp",
+        "resources/Media/Products/fragrances/dior-j-adore-3.webp"
+      ]
+    },
+    {
+      "title": "Dolce Shine Eau de",
+      "slug": "dolce-shine-eau-de",
+      "category": "fragrances",
+      "price": 69.99,
+      "oldPrice": 70,
+      "stock": 4,
+      "rating": 3.96,
+      "isPopular": false,
+      "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/fragrances/dolce-shine-eau-de-1.webp",
+        "resources/Media/Products/fragrances/dolce-shine-eau-de-2.webp",
+        "resources/Media/Products/fragrances/dolce-shine-eau-de-3.webp"
+      ]
+    },
+    {
+      "title": "Annibale Colombo Bed",
+      "slug": "annibale-colombo-bed",
+      "category": "furniture",
+      "price": 1899.99,
+      "oldPrice": 2078,
+      "stock": 88,
+      "rating": 4.77,
+      "isPopular": true,
+      "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/furniture/annibale-colombo-bed-1.webp",
+        "resources/Media/Products/furniture/annibale-colombo-bed-2.webp",
+        "resources/Media/Products/furniture/annibale-colombo-bed-3.webp"
+      ]
+    },
+    {
+      "title": "Annibale Colombo Sofa",
+      "slug": "annibale-colombo-sofa",
+      "category": "furniture",
+      "price": 2499.99,
+      "oldPrice": 2921,
+      "stock": 60,
+      "rating": 3.92,
+      "isPopular": false,
+      "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/furniture/annibale-colombo-sofa-1.webp",
+        "resources/Media/Products/furniture/annibale-colombo-sofa-2.webp",
+        "resources/Media/Products/furniture/annibale-colombo-sofa-3.webp"
+      ]
+    },
+    {
+      "title": "Bedside Table African Cherry",
+      "slug": "bedside-table-african-cherry",
+      "category": "furniture",
+      "price": 299.99,
+      "oldPrice": 371,
+      "stock": 64,
+      "rating": 2.87,
+      "isPopular": false,
+      "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/furniture/bedside-table-african-cherry-1.webp",
+        "resources/Media/Products/furniture/bedside-table-african-cherry-2.webp",
+        "resources/Media/Products/furniture/bedside-table-african-cherry-3.webp"
+      ]
+    },
+    {
+      "title": "Knoll Saarinen Executive Conference Chair",
+      "slug": "knoll-saarinen-executive-conference-chair",
+      "category": "furniture",
+      "price": 499.99,
+      "oldPrice": 510,
+      "stock": 26,
+      "rating": 4.88,
+      "isPopular": true,
+      "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/furniture/knoll-saarinen-executive-conference-chair-1.webp",
+        "resources/Media/Products/furniture/knoll-saarinen-executive-conference-chair-2.webp",
+        "resources/Media/Products/furniture/knoll-saarinen-executive-conference-chair-3.webp"
+      ]
+    },
+    {
+      "title": "Apple",
+      "slug": "apple",
+      "category": "groceries",
+      "price": 1.99,
+      "oldPrice": 2,
+      "stock": 8,
+      "rating": 4.19,
+      "isPopular": false,
+      "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/groceries/apple-1.webp"
+      ]
+    },
+    {
+      "title": "Beef Steak",
+      "slug": "beef-steak",
+      "category": "groceries",
+      "price": 12.99,
+      "oldPrice": 14,
+      "stock": 86,
+      "rating": 4.47,
+      "isPopular": true,
+      "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/groceries/beef-steak-1.webp"
+      ]
+    },
+    {
+      "title": "Cat Food",
+      "slug": "cat-food",
+      "category": "groceries",
+      "price": 8.99,
+      "oldPrice": 10,
+      "stock": 46,
+      "rating": 3.13,
+      "isPopular": false,
+      "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/groceries/cat-food-1.webp"
+      ]
+    },
+    {
+      "title": "Chicken Meat",
+      "slug": "chicken-meat",
+      "category": "groceries",
+      "price": 9.99,
+      "oldPrice": 12,
+      "stock": 97,
+      "rating": 3.19,
+      "isPopular": false,
+      "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/groceries/chicken-meat-1.webp",
+        "resources/Media/Products/groceries/chicken-meat-2.webp"
+      ]
+    },
+    {
+      "title": "Decoration Swing",
+      "slug": "decoration-swing",
+      "category": "home-decoration",
+      "price": 59.99,
+      "oldPrice": 67,
+      "stock": 47,
+      "rating": 3.16,
+      "isPopular": false,
+      "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/home-decoration/decoration-swing-1.webp",
+        "resources/Media/Products/home-decoration/decoration-swing-2.webp",
+        "resources/Media/Products/home-decoration/decoration-swing-3.webp"
+      ]
+    },
+    {
+      "title": "Family Tree Photo Frame",
+      "slug": "family-tree-photo-frame",
+      "category": "home-decoration",
+      "price": 29.99,
+      "oldPrice": 35,
+      "stock": 77,
+      "rating": 4.53,
+      "isPopular": true,
+      "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/home-decoration/family-tree-photo-frame-1.webp"
+      ]
+    },
+    {
+      "title": "House Showpiece Plant",
+      "slug": "house-showpiece-plant",
+      "category": "home-decoration",
+      "price": 39.99,
+      "oldPrice": 43,
+      "stock": 28,
+      "rating": 4.67,
+      "isPopular": true,
+      "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/home-decoration/house-showpiece-plant-1.webp",
+        "resources/Media/Products/home-decoration/house-showpiece-plant-2.webp",
+        "resources/Media/Products/home-decoration/house-showpiece-plant-3.webp"
+      ]
+    },
+    {
+      "title": "Plant Pot",
+      "slug": "plant-pot",
+      "category": "home-decoration",
+      "price": 14.99,
+      "oldPrice": 16,
+      "stock": 59,
+      "rating": 3.01,
+      "isPopular": false,
+      "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/home-decoration/plant-pot-1.webp",
+        "resources/Media/Products/home-decoration/plant-pot-2.webp",
+        "resources/Media/Products/home-decoration/plant-pot-3.webp"
+      ]
+    },
+    {
+      "title": "Bamboo Spatula",
+      "slug": "bamboo-spatula",
+      "category": "kitchen-accessories",
+      "price": 7.99,
+      "oldPrice": 8,
+      "stock": 37,
+      "rating": 3.27,
+      "isPopular": false,
+      "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/kitchen-accessories/bamboo-spatula-1.webp"
+      ]
+    },
+    {
+      "title": "Black Aluminium Cup",
+      "slug": "black-aluminium-cup",
+      "category": "kitchen-accessories",
+      "price": 5.99,
+      "oldPrice": 7,
+      "stock": 75,
+      "rating": 4.46,
+      "isPopular": true,
+      "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/kitchen-accessories/black-aluminium-cup-1.webp",
+        "resources/Media/Products/kitchen-accessories/black-aluminium-cup-2.webp"
+      ]
+    },
+    {
+      "title": "Black Whisk",
+      "slug": "black-whisk",
+      "category": "kitchen-accessories",
+      "price": 9.99,
+      "oldPrice": 11,
+      "stock": 73,
+      "rating": 3.9,
+      "isPopular": false,
+      "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/kitchen-accessories/black-whisk-1.webp"
+      ]
+    },
+    {
+      "title": "Boxed Blender",
+      "slug": "boxed-blender",
+      "category": "kitchen-accessories",
+      "price": 39.99,
+      "oldPrice": 43,
+      "stock": 9,
+      "rating": 4.56,
+      "isPopular": true,
+      "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/kitchen-accessories/boxed-blender-1.webp",
+        "resources/Media/Products/kitchen-accessories/boxed-blender-2.webp",
+        "resources/Media/Products/kitchen-accessories/boxed-blender-3.webp"
+      ]
+    },
+    {
+      "title": "Apple MacBook Pro 14 Inch Space Grey",
+      "slug": "apple-macbook-pro-14-inch-space-grey",
+      "category": "laptops",
+      "price": 1999.99,
+      "oldPrice": 2098,
+      "stock": 24,
+      "rating": 3.65,
+      "isPopular": false,
+      "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/laptops/apple-macbook-pro-14-inch-space-grey-1.webp",
+        "resources/Media/Products/laptops/apple-macbook-pro-14-inch-space-grey-2.webp",
+        "resources/Media/Products/laptops/apple-macbook-pro-14-inch-space-grey-3.webp"
+      ]
+    },
+    {
+      "title": "Asus Zenbook Pro Dual Screen Laptop",
+      "slug": "asus-zenbook-pro-dual-screen-laptop",
+      "category": "laptops",
+      "price": 1799.99,
+      "oldPrice": 2026,
+      "stock": 45,
+      "rating": 3.95,
+      "isPopular": false,
+      "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/laptops/asus-zenbook-pro-dual-screen-laptop-1.webp",
+        "resources/Media/Products/laptops/asus-zenbook-pro-dual-screen-laptop-2.webp",
+        "resources/Media/Products/laptops/asus-zenbook-pro-dual-screen-laptop-3.webp"
+      ]
+    },
+    {
+      "title": "Huawei Matebook X Pro",
+      "slug": "huawei-matebook-x-pro",
+      "category": "laptops",
+      "price": 1399.99,
+      "oldPrice": 1545,
+      "stock": 75,
+      "rating": 4.98,
+      "isPopular": true,
+      "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/laptops/huawei-matebook-x-pro-1.webp",
+        "resources/Media/Products/laptops/huawei-matebook-x-pro-2.webp",
+        "resources/Media/Products/laptops/huawei-matebook-x-pro-3.webp"
+      ]
+    },
+    {
+      "title": "Lenovo Yoga 920",
+      "slug": "lenovo-yoga-920",
+      "category": "laptops",
+      "price": 1099.99,
+      "oldPrice": 1177,
+      "stock": 40,
+      "rating": 2.86,
+      "isPopular": false,
+      "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/laptops/lenovo-yoga-920-1.webp",
+        "resources/Media/Products/laptops/lenovo-yoga-920-2.webp",
+        "resources/Media/Products/laptops/lenovo-yoga-920-3.webp"
+      ]
+    },
+    {
+      "title": "Blue & Black Check Shirt",
+      "slug": "blue-black-check-shirt",
+      "category": "mens-shirts",
+      "price": 29.99,
+      "oldPrice": 35,
+      "stock": 38,
+      "rating": 3.64,
+      "isPopular": false,
+      "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shirts/blue-black-check-shirt-1.webp",
+        "resources/Media/Products/mens-shirts/blue-black-check-shirt-2.webp",
+        "resources/Media/Products/mens-shirts/blue-black-check-shirt-3.webp"
+      ]
+    },
+    {
+      "title": "Gigabyte Aorus Men Tshirt",
+      "slug": "gigabyte-aorus-men-tshirt",
+      "category": "mens-shirts",
+      "price": 24.99,
+      "oldPrice": 25,
+      "stock": 90,
+      "rating": 3.18,
+      "isPopular": false,
+      "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shirts/gigabyte-aorus-men-tshirt-1.webp",
+        "resources/Media/Products/mens-shirts/gigabyte-aorus-men-tshirt-2.webp",
+        "resources/Media/Products/mens-shirts/gigabyte-aorus-men-tshirt-3.webp"
+      ]
+    },
+    {
+      "title": "Man Plaid Shirt",
+      "slug": "man-plaid-shirt",
+      "category": "mens-shirts",
+      "price": 34.99,
+      "oldPrice": 43,
+      "stock": 82,
+      "rating": 3.46,
+      "isPopular": false,
+      "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shirts/man-plaid-shirt-1.webp",
+        "resources/Media/Products/mens-shirts/man-plaid-shirt-2.webp",
+        "resources/Media/Products/mens-shirts/man-plaid-shirt-3.webp"
+      ]
+    },
+    {
+      "title": "Man Short Sleeve Shirt",
+      "slug": "man-short-sleeve-shirt",
+      "category": "mens-shirts",
+      "price": 19.99,
+      "oldPrice": 21,
+      "stock": 2,
+      "rating": 2.9,
+      "isPopular": false,
+      "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shirts/man-short-sleeve-shirt-1.webp",
+        "resources/Media/Products/mens-shirts/man-short-sleeve-shirt-2.webp",
+        "resources/Media/Products/mens-shirts/man-short-sleeve-shirt-3.webp"
+      ]
+    },
+    {
+      "title": "Nike Air Jordan 1 Red And Black",
+      "slug": "nike-air-jordan-1-red-and-black",
+      "category": "mens-shoes",
+      "price": 149.99,
+      "oldPrice": 156,
+      "stock": 7,
+      "rating": 4.77,
+      "isPopular": true,
+      "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shoes/nike-air-jordan-1-red-and-black-1.webp",
+        "resources/Media/Products/mens-shoes/nike-air-jordan-1-red-and-black-2.webp",
+        "resources/Media/Products/mens-shoes/nike-air-jordan-1-red-and-black-3.webp"
+      ]
+    },
+    {
+      "title": "Nike Baseball Cleats",
+      "slug": "nike-baseball-cleats",
+      "category": "mens-shoes",
+      "price": 79.99,
+      "oldPrice": 98,
+      "stock": 12,
+      "rating": 3.88,
+      "isPopular": false,
+      "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shoes/nike-baseball-cleats-1.webp",
+        "resources/Media/Products/mens-shoes/nike-baseball-cleats-2.webp",
+        "resources/Media/Products/mens-shoes/nike-baseball-cleats-3.webp"
+      ]
+    },
+    {
+      "title": "Puma Future Rider Trainers",
+      "slug": "puma-future-rider-trainers",
+      "category": "mens-shoes",
+      "price": 89.99,
+      "oldPrice": 94,
+      "stock": 90,
+      "rating": 4.9,
+      "isPopular": true,
+      "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shoes/puma-future-rider-trainers-1.webp",
+        "resources/Media/Products/mens-shoes/puma-future-rider-trainers-2.webp",
+        "resources/Media/Products/mens-shoes/puma-future-rider-trainers-3.webp"
+      ]
+    },
+    {
+      "title": "Sports Sneakers Off White & Red",
+      "slug": "sports-sneakers-off-white-red",
+      "category": "mens-shoes",
+      "price": 119.99,
+      "oldPrice": 126,
+      "stock": 17,
+      "rating": 4.77,
+      "isPopular": true,
+      "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/mens-shoes/sports-sneakers-off-white-red-1.webp",
+        "resources/Media/Products/mens-shoes/sports-sneakers-off-white-red-2.webp",
+        "resources/Media/Products/mens-shoes/sports-sneakers-off-white-red-3.webp"
+      ]
+    },
+    {
+      "title": "Brown Leather Belt Watch",
+      "slug": "brown-leather-belt-watch",
+      "category": "mens-watches",
+      "price": 89.99,
+      "oldPrice": 96,
+      "stock": 32,
+      "rating": 4.19,
+      "isPopular": false,
+      "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mens-watches/brown-leather-belt-watch-1.webp",
+        "resources/Media/Products/mens-watches/brown-leather-belt-watch-2.webp",
+        "resources/Media/Products/mens-watches/brown-leather-belt-watch-3.webp"
+      ]
+    },
+    {
+      "title": "Longines Master Collection",
+      "slug": "longines-master-collection",
+      "category": "mens-watches",
+      "price": 1499.99,
+      "oldPrice": 1812,
+      "stock": 100,
+      "rating": 3.87,
+      "isPopular": false,
+      "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mens-watches/longines-master-collection-1.webp",
+        "resources/Media/Products/mens-watches/longines-master-collection-2.webp",
+        "resources/Media/Products/mens-watches/longines-master-collection-3.webp"
+      ]
+    },
+    {
+      "title": "Rolex Cellini Date Black Dial",
+      "slug": "rolex-cellini-date-black-dial",
+      "category": "mens-watches",
+      "price": 8999.99,
+      "oldPrice": 9877,
+      "stock": 40,
+      "rating": 4.97,
+      "isPopular": true,
+      "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mens-watches/rolex-cellini-date-black-dial-1.webp",
+        "resources/Media/Products/mens-watches/rolex-cellini-date-black-dial-2.webp",
+        "resources/Media/Products/mens-watches/rolex-cellini-date-black-dial-3.webp"
+      ]
+    },
+    {
+      "title": "Rolex Cellini Moonphase",
+      "slug": "rolex-cellini-moonphase",
+      "category": "mens-watches",
+      "price": 12999.99,
+      "oldPrice": 15761,
+      "stock": 36,
+      "rating": 2.58,
+      "isPopular": false,
+      "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mens-watches/rolex-cellini-moonphase-1.webp",
+        "resources/Media/Products/mens-watches/rolex-cellini-moonphase-2.webp",
+        "resources/Media/Products/mens-watches/rolex-cellini-moonphase-3.webp"
+      ]
+    },
+    {
+      "title": "Amazon Echo Plus",
+      "slug": "amazon-echo-plus",
+      "category": "mobile-accessories",
+      "price": 99.99,
+      "oldPrice": 114,
+      "stock": 61,
+      "rating": 4.99,
+      "isPopular": true,
+      "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mobile-accessories/amazon-echo-plus-1.webp",
+        "resources/Media/Products/mobile-accessories/amazon-echo-plus-2.webp"
+      ]
+    },
+    {
+      "title": "Apple Airpods",
+      "slug": "apple-airpods",
+      "category": "mobile-accessories",
+      "price": 129.99,
+      "oldPrice": 154,
+      "stock": 67,
+      "rating": 4.15,
+      "isPopular": false,
+      "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mobile-accessories/apple-airpods-1.webp",
+        "resources/Media/Products/mobile-accessories/apple-airpods-2.webp",
+        "resources/Media/Products/mobile-accessories/apple-airpods-3.webp"
+      ]
+    },
+    {
+      "title": "Apple AirPods Max Silver",
+      "slug": "apple-airpods-max-silver",
+      "category": "mobile-accessories",
+      "price": 549.99,
+      "oldPrice": 637,
+      "stock": 59,
+      "rating": 3.47,
+      "isPopular": false,
+      "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mobile-accessories/apple-airpods-max-silver-1.webp"
+      ]
+    },
+    {
+      "title": "Apple Airpower Wireless Charger",
+      "slug": "apple-airpower-wireless-charger",
+      "category": "mobile-accessories",
+      "price": 79.99,
+      "oldPrice": 84,
+      "stock": 1,
+      "rating": 3.68,
+      "isPopular": false,
+      "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/mobile-accessories/apple-airpower-wireless-charger-1.webp"
+      ]
+    },
+    {
+      "title": "Generic Motorcycle",
+      "slug": "generic-motorcycle",
+      "category": "motorcycle",
+      "price": 3999.99,
+      "oldPrice": 4551,
+      "stock": 34,
+      "rating": 4.91,
+      "isPopular": true,
+      "description": "The Generic Motorcycle is a versatile and reliable bike suitable for various riding preferences. With a balanced design, it provides a comfortable and efficient riding experience.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/motorcycle/generic-motorcycle-1.webp",
+        "resources/Media/Products/motorcycle/generic-motorcycle-2.webp",
+        "resources/Media/Products/motorcycle/generic-motorcycle-3.webp"
+      ]
+    },
+    {
+      "title": "Kawasaki Z800",
+      "slug": "kawasaki-z800",
+      "category": "motorcycle",
+      "price": 8999.99,
+      "oldPrice": 9974,
+      "stock": 52,
+      "rating": 3.98,
+      "isPopular": false,
+      "description": "The Kawasaki Z800 is a powerful and agile sportbike known for its striking design and performance. It's equipped with advanced features, making it a favorite among motorcycle enthusiasts.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/motorcycle/kawasaki-z800-1.webp",
+        "resources/Media/Products/motorcycle/kawasaki-z800-2.webp",
+        "resources/Media/Products/motorcycle/kawasaki-z800-3.webp"
+      ]
+    },
+    {
+      "title": "MotoGP CI.H1",
+      "slug": "motogp-ci-h1",
+      "category": "motorcycle",
+      "price": 14999.99,
+      "oldPrice": 16115,
+      "stock": 10,
+      "rating": 2.97,
+      "isPopular": false,
+      "description": "The MotoGP CI.H1 is a high-performance motorcycle inspired by MotoGP racing technology. It offers cutting-edge features and precision engineering for an exhilarating riding experience.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/motorcycle/motogp-ci-h1-1.webp",
+        "resources/Media/Products/motorcycle/motogp-ci-h1-2.webp",
+        "resources/Media/Products/motorcycle/motogp-ci-h1-3.webp"
+      ]
+    },
+    {
+      "title": "Scooter Motorcycle",
+      "slug": "scooter-motorcycle",
+      "category": "motorcycle",
+      "price": 2999.99,
+      "oldPrice": 3201,
+      "stock": 84,
+      "rating": 2.53,
+      "isPopular": false,
+      "description": "The Scooter Motorcycle is a practical and fuel-efficient bike ideal for urban commuting. It features a step-through design and user-friendly controls for easy maneuverability.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/motorcycle/scooter-motorcycle-1.webp",
+        "resources/Media/Products/motorcycle/scooter-motorcycle-2.webp",
+        "resources/Media/Products/motorcycle/scooter-motorcycle-3.webp"
+      ]
+    },
+    {
+      "title": "Attitude Super Leaves Hand Soap",
+      "slug": "attitude-super-leaves-hand-soap",
+      "category": "skin-care",
+      "price": 8.99,
+      "oldPrice": 11,
+      "stock": 94,
+      "rating": 3.19,
+      "isPopular": false,
+      "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/skin-care/attitude-super-leaves-hand-soap-1.webp",
+        "resources/Media/Products/skin-care/attitude-super-leaves-hand-soap-2.webp",
+        "resources/Media/Products/skin-care/attitude-super-leaves-hand-soap-3.webp"
+      ]
+    },
+    {
+      "title": "Olay Ultra Moisture Shea Butter Body Wash",
+      "slug": "olay-ultra-moisture-shea-butter-body-wash",
+      "category": "skin-care",
+      "price": 12.99,
+      "oldPrice": 16,
+      "stock": 34,
+      "rating": 4.51,
+      "isPopular": true,
+      "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/skin-care/olay-ultra-moisture-shea-butter-body-wash-1.webp",
+        "resources/Media/Products/skin-care/olay-ultra-moisture-shea-butter-body-wash-2.webp",
+        "resources/Media/Products/skin-care/olay-ultra-moisture-shea-butter-body-wash-3.webp"
+      ]
+    },
+    {
+      "title": "Vaseline Men Body and Face Lotion",
+      "slug": "vaseline-men-body-and-face-lotion",
+      "category": "skin-care",
+      "price": 9.99,
+      "oldPrice": 12,
+      "stock": 95,
+      "rating": 3.16,
+      "isPopular": false,
+      "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/skin-care/vaseline-men-body-and-face-lotion-1.webp",
+        "resources/Media/Products/skin-care/vaseline-men-body-and-face-lotion-2.webp",
+        "resources/Media/Products/skin-care/vaseline-men-body-and-face-lotion-3.webp"
+      ]
+    },
+    {
+      "title": "iPhone 5s",
+      "slug": "iphone-5s",
+      "category": "smartphones",
+      "price": 199.99,
+      "oldPrice": 230,
+      "stock": 25,
+      "rating": 2.83,
+      "isPopular": false,
+      "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/smartphones/iphone-5s-1.webp",
+        "resources/Media/Products/smartphones/iphone-5s-2.webp",
+        "resources/Media/Products/smartphones/iphone-5s-3.webp"
+      ]
+    },
+    {
+      "title": "iPhone 6",
+      "slug": "iphone-6",
+      "category": "smartphones",
+      "price": 299.99,
+      "oldPrice": 321,
+      "stock": 60,
+      "rating": 3.41,
+      "isPopular": false,
+      "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/smartphones/iphone-6-1.webp",
+        "resources/Media/Products/smartphones/iphone-6-2.webp",
+        "resources/Media/Products/smartphones/iphone-6-3.webp"
+      ]
+    },
+    {
+      "title": "iPhone 13 Pro",
+      "slug": "iphone-13-pro",
+      "category": "smartphones",
+      "price": 1099.99,
+      "oldPrice": 1214,
+      "stock": 56,
+      "rating": 4.12,
+      "isPopular": false,
+      "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/smartphones/iphone-13-pro-1.webp",
+        "resources/Media/Products/smartphones/iphone-13-pro-2.webp",
+        "resources/Media/Products/smartphones/iphone-13-pro-3.webp"
+      ]
+    },
+    {
+      "title": "iPhone X",
+      "slug": "iphone-x",
+      "category": "smartphones",
+      "price": 899.99,
+      "oldPrice": 1119,
+      "stock": 37,
+      "rating": 2.51,
+      "isPopular": false,
+      "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/smartphones/iphone-x-1.webp",
+        "resources/Media/Products/smartphones/iphone-x-2.webp",
+        "resources/Media/Products/smartphones/iphone-x-3.webp"
+      ]
+    },
+    {
+      "title": "American Football",
+      "slug": "american-football",
+      "category": "sports-accessories",
+      "price": 19.99,
+      "oldPrice": 21,
+      "stock": 53,
+      "rating": 4.91,
+      "isPopular": true,
+      "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sports-accessories/american-football-1.webp"
+      ]
+    },
+    {
+      "title": "Baseball Ball",
+      "slug": "baseball-ball",
+      "category": "sports-accessories",
+      "price": 8.99,
+      "oldPrice": 9,
+      "stock": 100,
+      "rating": 2.57,
+      "isPopular": false,
+      "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sports-accessories/baseball-ball-1.webp"
+      ]
+    },
+    {
+      "title": "Baseball Glove",
+      "slug": "baseball-glove",
+      "category": "sports-accessories",
+      "price": 24.99,
+      "oldPrice": 26,
+      "stock": 22,
+      "rating": 3.96,
+      "isPopular": false,
+      "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sports-accessories/baseball-glove-1.webp",
+        "resources/Media/Products/sports-accessories/baseball-glove-2.webp",
+        "resources/Media/Products/sports-accessories/baseball-glove-3.webp"
+      ]
+    },
+    {
+      "title": "Basketball",
+      "slug": "basketball",
+      "category": "sports-accessories",
+      "price": 14.99,
+      "oldPrice": 16,
+      "stock": 75,
+      "rating": 4.66,
+      "isPopular": true,
+      "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sports-accessories/basketball-1.webp"
+      ]
+    },
+    {
+      "title": "Black Sun Glasses",
+      "slug": "black-sun-glasses",
+      "category": "sunglasses",
+      "price": 29.99,
+      "oldPrice": 32,
+      "stock": 60,
+      "rating": 4.41,
+      "isPopular": true,
+      "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sunglasses/black-sun-glasses-1.webp",
+        "resources/Media/Products/sunglasses/black-sun-glasses-2.webp",
+        "resources/Media/Products/sunglasses/black-sun-glasses-3.webp"
+      ]
+    },
+    {
+      "title": "Classic Sun Glasses",
+      "slug": "classic-sun-glasses",
+      "category": "sunglasses",
+      "price": 24.99,
+      "oldPrice": 26,
+      "stock": 1,
+      "rating": 3.86,
+      "isPopular": false,
+      "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sunglasses/classic-sun-glasses-1.webp",
+        "resources/Media/Products/sunglasses/classic-sun-glasses-2.webp",
+        "resources/Media/Products/sunglasses/classic-sun-glasses-3.webp"
+      ]
+    },
+    {
+      "title": "Green and Black Glasses",
+      "slug": "green-and-black-glasses",
+      "category": "sunglasses",
+      "price": 34.99,
+      "oldPrice": 35,
+      "stock": 24,
+      "rating": 4.55,
+      "isPopular": true,
+      "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sunglasses/green-and-black-glasses-1.webp",
+        "resources/Media/Products/sunglasses/green-and-black-glasses-2.webp",
+        "resources/Media/Products/sunglasses/green-and-black-glasses-3.webp"
+      ]
+    },
+    {
+      "title": "Party Glasses",
+      "slug": "party-glasses",
+      "category": "sunglasses",
+      "price": 19.99,
+      "oldPrice": 23,
+      "stock": 86,
+      "rating": 2.79,
+      "isPopular": false,
+      "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/sunglasses/party-glasses-1.webp",
+        "resources/Media/Products/sunglasses/party-glasses-2.webp",
+        "resources/Media/Products/sunglasses/party-glasses-3.webp"
+      ]
+    },
+    {
+      "title": "iPad Mini 2021 Starlight",
+      "slug": "ipad-mini-2021-starlight",
+      "category": "tablets",
+      "price": 499.99,
+      "oldPrice": 519,
+      "stock": 47,
+      "rating": 3.18,
+      "isPopular": false,
+      "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/tablets/ipad-mini-2021-starlight-1.webp",
+        "resources/Media/Products/tablets/ipad-mini-2021-starlight-2.webp",
+        "resources/Media/Products/tablets/ipad-mini-2021-starlight-3.webp"
+      ]
+    },
+    {
+      "title": "Samsung Galaxy Tab S8 Plus Grey",
+      "slug": "samsung-galaxy-tab-s8-plus-grey",
+      "category": "tablets",
+      "price": 599.99,
+      "oldPrice": 692,
+      "stock": 62,
+      "rating": 4.68,
+      "isPopular": true,
+      "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/tablets/samsung-galaxy-tab-s8-plus-grey-1.webp",
+        "resources/Media/Products/tablets/samsung-galaxy-tab-s8-plus-grey-2.webp",
+        "resources/Media/Products/tablets/samsung-galaxy-tab-s8-plus-grey-3.webp"
+      ]
+    },
+    {
+      "title": "Samsung Galaxy Tab White",
+      "slug": "samsung-galaxy-tab-white",
+      "category": "tablets",
+      "price": 349.99,
+      "oldPrice": 428,
+      "stock": 92,
+      "rating": 3.72,
+      "isPopular": false,
+      "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/tablets/samsung-galaxy-tab-white-1.webp",
+        "resources/Media/Products/tablets/samsung-galaxy-tab-white-2.webp",
+        "resources/Media/Products/tablets/samsung-galaxy-tab-white-3.webp"
+      ]
+    },
+    {
+      "title": "Blue Frock",
+      "slug": "blue-frock",
+      "category": "tops",
+      "price": 29.99,
+      "oldPrice": 34,
+      "stock": 52,
+      "rating": 4.17,
+      "isPopular": false,
+      "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/tops/blue-frock-1.webp",
+        "resources/Media/Products/tops/blue-frock-2.webp",
+        "resources/Media/Products/tops/blue-frock-3.webp"
+      ]
+    },
+    {
+      "title": "Girl Summer Dress",
+      "slug": "girl-summer-dress",
+      "category": "tops",
+      "price": 19.99,
+      "oldPrice": 25,
+      "stock": 43,
+      "rating": 4.77,
+      "isPopular": true,
+      "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/tops/girl-summer-dress-1.webp",
+        "resources/Media/Products/tops/girl-summer-dress-2.webp",
+        "resources/Media/Products/tops/girl-summer-dress-3.webp"
+      ]
+    },
+    {
+      "title": "Gray Dress",
+      "slug": "gray-dress",
+      "category": "tops",
+      "price": 34.99,
+      "oldPrice": 41,
+      "stock": 55,
+      "rating": 2.72,
+      "isPopular": false,
+      "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/tops/gray-dress-1.webp",
+        "resources/Media/Products/tops/gray-dress-2.webp",
+        "resources/Media/Products/tops/gray-dress-3.webp"
+      ]
+    },
+    {
+      "title": "Short Frock",
+      "slug": "short-frock",
+      "category": "tops",
+      "price": 24.99,
+      "oldPrice": 29,
+      "stock": 22,
+      "rating": 3.23,
+      "isPopular": false,
+      "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/tops/short-frock-1.webp",
+        "resources/Media/Products/tops/short-frock-2.webp",
+        "resources/Media/Products/tops/short-frock-3.webp"
+      ]
+    },
+    {
+      "title": "300 Touring",
+      "slug": "300-touring",
+      "category": "vehicle",
+      "price": 28999.99,
+      "oldPrice": 30202,
+      "stock": 54,
+      "rating": 4.05,
+      "isPopular": false,
+      "description": "The 300 Touring is a stylish and comfortable sedan, known for its luxurious features and smooth performance.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/vehicle/300-touring-1.webp",
+        "resources/Media/Products/vehicle/300-touring-2.webp",
+        "resources/Media/Products/vehicle/300-touring-3.webp"
+      ]
+    },
+    {
+      "title": "Charger SXT RWD",
+      "slug": "charger-sxt-rwd",
+      "category": "vehicle",
+      "price": 32999.99,
+      "oldPrice": 35959,
+      "stock": 57,
+      "rating": 2.58,
+      "isPopular": false,
+      "description": "The Charger SXT RWD is a powerful and sporty rear-wheel-drive sedan, offering a blend of performance and practicality.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/vehicle/charger-sxt-rwd-1.webp",
+        "resources/Media/Products/vehicle/charger-sxt-rwd-2.webp",
+        "resources/Media/Products/vehicle/charger-sxt-rwd-3.webp"
+      ]
+    },
+    {
+      "title": "Dodge Hornet GT Plus",
+      "slug": "dodge-hornet-gt-plus",
+      "category": "vehicle",
+      "price": 24999.99,
+      "oldPrice": 25675,
+      "stock": 82,
+      "rating": 2.65,
+      "isPopular": false,
+      "description": "The Dodge Hornet GT Plus is a compact and agile hatchback, perfect for urban driving with a touch of sportiness.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/vehicle/dodge-hornet-gt-plus-1.webp",
+        "resources/Media/Products/vehicle/dodge-hornet-gt-plus-2.webp",
+        "resources/Media/Products/vehicle/dodge-hornet-gt-plus-3.webp"
+      ]
+    },
+    {
+      "title": "Durango SXT RWD",
+      "slug": "durango-sxt-rwd",
+      "category": "vehicle",
+      "price": 36999.99,
+      "oldPrice": 44280,
+      "stock": 95,
+      "rating": 4.07,
+      "isPopular": false,
+      "description": "The Durango SXT RWD is a spacious and versatile SUV, known for its strong performance and family-friendly features.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/vehicle/durango-sxt-rwd-1.webp",
+        "resources/Media/Products/vehicle/durango-sxt-rwd-2.webp",
+        "resources/Media/Products/vehicle/durango-sxt-rwd-3.webp"
+      ]
+    },
+    {
+      "title": "Blue Women's Handbag",
+      "slug": "blue-women-s-handbag",
+      "category": "womens-bags",
+      "price": 49.99,
+      "oldPrice": 61,
+      "stock": 76,
+      "rating": 2.92,
+      "isPopular": false,
+      "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-bags/blue-women-s-handbag-1.webp",
+        "resources/Media/Products/womens-bags/blue-women-s-handbag-2.webp",
+        "resources/Media/Products/womens-bags/blue-women-s-handbag-3.webp"
+      ]
+    },
+    {
+      "title": "Heshe Women's Leather Bag",
+      "slug": "heshe-women-s-leather-bag",
+      "category": "womens-bags",
+      "price": 129.99,
+      "oldPrice": 135,
+      "stock": 99,
+      "rating": 4.92,
+      "isPopular": true,
+      "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-bags/heshe-women-s-leather-bag-1.webp",
+        "resources/Media/Products/womens-bags/heshe-women-s-leather-bag-2.webp",
+        "resources/Media/Products/womens-bags/heshe-women-s-leather-bag-3.webp"
+      ]
+    },
+    {
+      "title": "Prada Women Bag",
+      "slug": "prada-women-bag",
+      "category": "womens-bags",
+      "price": 599.99,
+      "oldPrice": 698,
+      "stock": 75,
+      "rating": 2.71,
+      "isPopular": false,
+      "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-bags/prada-women-bag-1.webp",
+        "resources/Media/Products/womens-bags/prada-women-bag-2.webp",
+        "resources/Media/Products/womens-bags/prada-women-bag-3.webp"
+      ]
+    },
+    {
+      "title": "White Faux Leather Backpack",
+      "slug": "white-faux-leather-backpack",
+      "category": "womens-bags",
+      "price": 39.99,
+      "oldPrice": 47,
+      "stock": 39,
+      "rating": 3.36,
+      "isPopular": false,
+      "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-bags/white-faux-leather-backpack-1.webp",
+        "resources/Media/Products/womens-bags/white-faux-leather-backpack-2.webp",
+        "resources/Media/Products/womens-bags/white-faux-leather-backpack-3.webp"
+      ]
+    },
+    {
+      "title": "Black Women's Gown",
+      "slug": "black-women-s-gown",
+      "category": "womens-dresses",
+      "price": 129.99,
+      "oldPrice": 145,
+      "stock": 25,
+      "rating": 3.64,
+      "isPopular": false,
+      "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/womens-dresses/black-women-s-gown-1.webp",
+        "resources/Media/Products/womens-dresses/black-women-s-gown-2.webp",
+        "resources/Media/Products/womens-dresses/black-women-s-gown-3.webp"
+      ]
+    },
+    {
+      "title": "Corset Leather With Skirt",
+      "slug": "corset-leather-with-skirt",
+      "category": "womens-dresses",
+      "price": 89.99,
+      "oldPrice": 107,
+      "stock": 30,
+      "rating": 3.05,
+      "isPopular": false,
+      "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/womens-dresses/corset-leather-with-skirt-1.webp",
+        "resources/Media/Products/womens-dresses/corset-leather-with-skirt-2.webp",
+        "resources/Media/Products/womens-dresses/corset-leather-with-skirt-3.webp"
+      ]
+    },
+    {
+      "title": "Corset With Black Skirt",
+      "slug": "corset-with-black-skirt",
+      "category": "womens-dresses",
+      "price": 79.99,
+      "oldPrice": 94,
+      "stock": 33,
+      "rating": 4.52,
+      "isPopular": true,
+      "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/womens-dresses/corset-with-black-skirt-1.webp",
+        "resources/Media/Products/womens-dresses/corset-with-black-skirt-2.webp",
+        "resources/Media/Products/womens-dresses/corset-with-black-skirt-3.webp"
+      ]
+    },
+    {
+      "title": "Dress Pea",
+      "slug": "dress-pea",
+      "category": "womens-dresses",
+      "price": 49.99,
+      "oldPrice": 61,
+      "stock": 6,
+      "rating": 4.88,
+      "isPopular": true,
+      "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "resources/Media/Products/womens-dresses/dress-pea-1.webp",
+        "resources/Media/Products/womens-dresses/dress-pea-2.webp",
+        "resources/Media/Products/womens-dresses/dress-pea-3.webp"
+      ]
+    },
+    {
+      "title": "Green Crystal Earring",
+      "slug": "green-crystal-earring",
+      "category": "womens-jewellery",
+      "price": 29.99,
+      "oldPrice": 35,
+      "stock": 54,
+      "rating": 3.96,
+      "isPopular": false,
+      "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-jewellery/green-crystal-earring-1.webp",
+        "resources/Media/Products/womens-jewellery/green-crystal-earring-2.webp",
+        "resources/Media/Products/womens-jewellery/green-crystal-earring-3.webp"
+      ]
+    },
+    {
+      "title": "Green Oval Earring",
+      "slug": "green-oval-earring",
+      "category": "womens-jewellery",
+      "price": 24.99,
+      "oldPrice": 29,
+      "stock": 73,
+      "rating": 3.57,
+      "isPopular": false,
+      "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-jewellery/green-oval-earring-1.webp",
+        "resources/Media/Products/womens-jewellery/green-oval-earring-2.webp",
+        "resources/Media/Products/womens-jewellery/green-oval-earring-3.webp"
+      ]
+    },
+    {
+      "title": "Tropical Earring",
+      "slug": "tropical-earring",
+      "category": "womens-jewellery",
+      "price": 19.99,
+      "oldPrice": 20,
+      "stock": 1,
+      "rating": 4.4,
+      "isPopular": true,
+      "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-jewellery/tropical-earring-1.webp",
+        "resources/Media/Products/womens-jewellery/tropical-earring-2.webp",
+        "resources/Media/Products/womens-jewellery/tropical-earring-3.webp"
+      ]
+    },
+    {
+      "title": "Black & Brown Slipper",
+      "slug": "black-brown-slipper",
+      "category": "womens-shoes",
+      "price": 19.99,
+      "oldPrice": 21,
+      "stock": 3,
+      "rating": 2.53,
+      "isPopular": false,
+      "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/womens-shoes/black-brown-slipper-1.webp",
+        "resources/Media/Products/womens-shoes/black-brown-slipper-2.webp",
+        "resources/Media/Products/womens-shoes/black-brown-slipper-3.webp"
+      ]
+    },
+    {
+      "title": "Calvin Klein Heel Shoes",
+      "slug": "calvin-klein-heel-shoes",
+      "category": "womens-shoes",
+      "price": 79.99,
+      "oldPrice": 83,
+      "stock": 93,
+      "rating": 4.92,
+      "isPopular": true,
+      "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/womens-shoes/calvin-klein-heel-shoes-1.webp",
+        "resources/Media/Products/womens-shoes/calvin-klein-heel-shoes-2.webp",
+        "resources/Media/Products/womens-shoes/calvin-klein-heel-shoes-3.webp"
+      ]
+    },
+    {
+      "title": "Golden Shoes Woman",
+      "slug": "golden-shoes-woman",
+      "category": "womens-shoes",
+      "price": 49.99,
+      "oldPrice": 58,
+      "stock": 88,
+      "rating": 3.26,
+      "isPopular": false,
+      "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/womens-shoes/golden-shoes-woman-1.webp",
+        "resources/Media/Products/womens-shoes/golden-shoes-woman-2.webp",
+        "resources/Media/Products/womens-shoes/golden-shoes-woman-3.webp"
+      ]
+    },
+    {
+      "title": "Pampi Shoes",
+      "slug": "pampi-shoes",
+      "category": "womens-shoes",
+      "price": 29.99,
+      "oldPrice": 35,
+      "stock": 49,
+      "rating": 3.05,
+      "isPopular": false,
+      "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "images": [
+        "resources/Media/Products/womens-shoes/pampi-shoes-1.webp",
+        "resources/Media/Products/womens-shoes/pampi-shoes-2.webp",
+        "resources/Media/Products/womens-shoes/pampi-shoes-3.webp"
+      ]
+    },
+    {
+      "title": "IWC Ingenieur Automatic Steel",
+      "slug": "iwc-ingenieur-automatic-steel",
+      "category": "womens-watches",
+      "price": 4999.99,
+      "oldPrice": 5522,
+      "stock": 90,
+      "rating": 2.93,
+      "isPopular": false,
+      "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-watches/iwc-ingenieur-automatic-steel-1.webp",
+        "resources/Media/Products/womens-watches/iwc-ingenieur-automatic-steel-2.webp",
+        "resources/Media/Products/womens-watches/iwc-ingenieur-automatic-steel-3.webp"
+      ]
+    },
+    {
+      "title": "Rolex Cellini Moonphase",
+      "slug": "rolex-cellini-moonphase",
+      "category": "womens-watches",
+      "price": 15999.99,
+      "oldPrice": 16686,
+      "stock": 52,
+      "rating": 3.83,
+      "isPopular": false,
+      "description": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-watches/rolex-cellini-moonphase-1.webp",
+        "resources/Media/Products/womens-watches/rolex-cellini-moonphase-2.webp",
+        "resources/Media/Products/womens-watches/rolex-cellini-moonphase-3.webp"
+      ]
+    },
+    {
+      "title": "Rolex Datejust Women",
+      "slug": "rolex-datejust-women",
+      "category": "womens-watches",
+      "price": 10999.99,
+      "oldPrice": 13086,
+      "stock": 4,
+      "rating": 2.86,
+      "isPopular": false,
+      "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-watches/rolex-datejust-women-1.webp",
+        "resources/Media/Products/womens-watches/rolex-datejust-women-2.webp",
+        "resources/Media/Products/womens-watches/rolex-datejust-women-3.webp"
+      ]
+    },
+    {
+      "title": "Watch Gold for Women",
+      "slug": "watch-gold-for-women",
+      "category": "womens-watches",
+      "price": 799.99,
+      "oldPrice": 980,
+      "stock": 0,
+      "rating": 4.24,
+      "isPopular": false,
+      "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+      "sizes": [],
+      "images": [
+        "resources/Media/Products/womens-watches/watch-gold-for-women-1.webp",
+        "resources/Media/Products/womens-watches/watch-gold-for-women-2.webp",
+        "resources/Media/Products/womens-watches/watch-gold-for-women-3.webp"
+      ]
+    }
+  ]
+}
