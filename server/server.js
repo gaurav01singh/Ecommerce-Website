@@ -40,6 +40,14 @@ app.use(morgan("dev"));
 // Serve local & downloaded media assets
 app.use("/media", express.static(path.resolve(__dirname, "../resources/Media")));
 
+app.get("/", (_req, res) => {
+  res.json({
+    success: true,
+    message: "Shopy E-Commerce API is running",
+    data: { health: "/api/v1/health", apiBase: "/api/v1" },
+  });
+});
+
 app.get("/api/v1/health", (_req, res) => {
   res.json({
     success: true,
@@ -66,6 +74,10 @@ app.use((err, _req, res, _next) => {
 });
 
 const PORT = process.env.PORT || 8081;
-app.listen(PORT, () => {
-  console.log(`API server running on http://localhost:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`API server running on http://localhost:${PORT}`);
+  });
+}
+
+export default app;
