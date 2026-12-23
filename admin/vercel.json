@@ -5,7 +5,7 @@
     "rewrites": [
         {
             "source": "/api/:path*",
-            "destination": "https://ecommerce-website-beta-inky.vercel.app//api/:path*"
+            "destination": "https://ecommerce-website-beta-inky.vercel.app/api/:path*"
         },
         {
             "source": "/media/:path*",
