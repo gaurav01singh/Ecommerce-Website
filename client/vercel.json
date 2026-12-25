@@ -12,6 +12,18 @@
       "destination": "https://ecommerce-website-beta-inky.vercel.app/media/:path*"
     },
     {
+      "source": "/sitemap.xml",
+      "destination": "https://ecommerce-website-beta-inky.vercel.app/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "destination": "https://ecommerce-website-beta-inky.vercel.app/llms.txt"
+    },
+    {
+      "source": "/llms-full.txt",
+      "destination": "https://ecommerce-website-beta-inky.vercel.app/llms-full.txt"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

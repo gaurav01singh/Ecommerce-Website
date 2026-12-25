@@ -1,0 +1,17 @@
+{
+  "name": "Shopy — Modern E-Commerce Store",
+  "short_name": "Shopy",
+  "description": "Curated electronics, smartphones, laptops, fashion, watches, beauty, and home essentials delivered across India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e11d48",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/media/Favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

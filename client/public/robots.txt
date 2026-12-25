@@ -1,0 +1,48 @@
+User-agent: *
+Allow: /
+Allow: /products
+Allow: /product/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /cart
+Disallow: /checkout
+Disallow: /login
+Disallow: /register
+Disallow: /verify-otp
+Disallow: /my-list
+Disallow: /my-orders
+Disallow: /my-account
+Disallow: /api/
+
+# AI / Generative Engine Crawlers (GEO)
+User-agent: GPTBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /login
+Disallow: /register
+Disallow: /verify-otp
+Disallow: /my-
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /my-
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /my-
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /my-
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://shopyshop-theta.vercel.app/sitemap.xml

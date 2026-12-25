@@ -1,15 +1,16 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
-import { Heart, Minus, Plus, ShoppingBag, Star } from "lucide-react";
+import { Link, useParams } from "react-router-dom";
+import { ChevronRight, Heart, Minus, Plus, ShoppingBag, Star } from "lucide-react";
 import toast from "react-hot-toast";
 import api from "../api/axios";
 import { useAuth } from "../context/AuthContext";
 import { useStore } from "../context/StoreContext";
+import Seo, { SITE_URL, toAbsoluteUrl } from "../components/Seo";
 
 export default function ProductDetailPage() {
   const { id } = useParams();
   const { user } = useAuth();
-  const { addToCart, toggleWishlist, isInWishlist } = useStore();
+  const { addToCart, toggleWishlist, isInWishlist, settings } = useStore();
   const [product, setProduct] = useState(null);
   const [activeImg, setActiveImg] = useState(0);
   const [zoomStyle, setZoomStyle] = useState({});
@@ -81,9 +82,133 @@ export default function ProductDetailPage() {
       ? Math.round(((product.oldPrice - product.price) / product.oldPrice) * 100)
       : 0;
   const wishlisted = isInWishlist(product._id);
+  const siteName = settings?.siteName || "Shopy";
+  const productUrl = `${SITE_URL}/product/${product._id}`;
+  const productImages = (product.images?.length ? product.images : ["/media/iphone-14-pro-1.jpg.webp"]).map(
+    (img) => toAbsoluteUrl(img)
+  );
+  const cleanDescription = String(product.description || "").replace(/\s+/g, " ").trim();
+  const metaDescription = cleanDescription
+    ? `${cleanDescription.slice(0, 145)}${cleanDescription.length > 145 ? "..." : ""} Buy online in India for ₹${Number(product.price).toLocaleString("en-IN")}.`
+    : `Buy ${product.name} online at ${siteName} for ₹${Number(product.price).toLocaleString("en-IN")}.`;
+  const reviewCount = product.numReviews || reviews.length;
+
+  const productSchemas = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: product.name,
+      description: cleanDescription || metaDescription,
+      image: productImages,
+      sku: product.slug || product._id,
+      category: product.category?.name || "General",
+      brand: {
+        "@type": "Brand",
+        name: siteName,
+      },
+      offers: {
+        "@type": "Offer",
+        url: productUrl,
+        priceCurrency: "INR",
+        price: Number(product.price),
+        availability:
+          product.stock > 0
+            ? "https://schema.org/InStock"
+            : "https://schema.org/OutOfStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: {
+          "@type": "Organization",
+          name: siteName,
+        },
+      },
+      ...(reviewCount > 0
+        ? {
+            aggregateRating: {
+              "@type": "AggregateRating",
+              ratingValue: Number(product.rating || 4.5).toFixed(1),
+              reviewCount,
+              bestRating: "5",
+              worstRating: "1",
+            },
+          }
+        : {}),
+      ...(reviews.length > 0
+        ? {
+            review: reviews.slice(0, 5).map((r) => ({
+              "@type": "Review",
+              author: {
+                "@type": "Person",
+                name: r.userName || "Verified Buyer",
+              },
+              reviewRating: {
+                "@type": "Rating",
+                ratingValue: r.rating,
+                bestRating: "5",
+                worstRating: "1",
+              },
+              reviewBody: r.comment,
+            })),
+          }
+        : {}),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+        { "@type": "ListItem", position: 2, name: "Products", item: `${SITE_URL}/products` },
+        ...(product.category?.slug
+          ? [
+              {
+                "@type": "ListItem",
+                position: 3,
+                name: product.category.name,
+                item: `${SITE_URL}/products?category=${encodeURIComponent(product.category.slug)}`,
+              },
+            ]
+          : []),
+        {
+          "@type": "ListItem",
+          position: product.category?.slug ? 4 : 3,
+          name: product.name,
+          item: productUrl,
+        },
+      ],
+    },
+  ];
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+      <Seo
+        title={`${product.name} — Buy Online`}
+        description={metaDescription}
+        canonical={`/product/${product._id}`}
+        image={productImages[0]}
+        type="product"
+        siteName={siteName}
+        jsonLd={productSchemas}
+      />
+
+      <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
+        <Link to="/" className="hover:text-rose-600 transition-colors">Home</Link>
+        <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+        <Link to="/products" className="hover:text-rose-600 transition-colors">Products</Link>
+        {product.category?.slug && (
+          <>
+            <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+            <Link
+              to={`/products?category=${encodeURIComponent(product.category.slug)}`}
+              className="hover:text-rose-600 transition-colors"
+            >
+              {product.category.name}
+            </Link>
+          </>
+        )}
+        <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+        <span className="text-slate-800 font-medium truncate max-w-[220px] sm:max-w-sm">
+          {product.name}
+        </span>
+      </nav>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
         {/* Image Gallery (55% ~ 7 cols) */}
         <div className="lg:col-span-7 space-y-4">
@@ -111,7 +236,7 @@ export default function ProductDetailPage() {
                     activeImg === idx ? "border-rose-600 ring-2 ring-rose-600/20" : "border-slate-200"
                   }`}
                 >
-                  <img src={img} alt="" className="w-full h-full object-cover" />
+                  <img src={img} alt={`${product.name} view ${idx + 1}`} className="w-full h-full object-cover" />
                 </button>
               ))}
             </div>

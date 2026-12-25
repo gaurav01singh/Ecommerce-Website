@@ -4,9 +4,29 @@ import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import api from "../api/axios";
 import { useStore } from "../context/StoreContext";
 import ProductCard from "../components/ProductCard";
+import Seo, { SITE_URL, toAbsoluteUrl } from "../components/Seo";
+
+const STORE_FAQS = [
+  {
+    q: "What payment methods does Shopy accept?",
+    a: "You can pay securely using Razorpay, PayPal, or Cash on Delivery (COD) on eligible orders across India.",
+  },
+  {
+    q: "What currency are product prices listed in?",
+    a: "All prices across the Shopy storefront are listed in Indian Rupees (INR, ₹).",
+  },
+  {
+    q: "How do I track my order status?",
+    a: "Sign in to your account and open My Orders to check live order progress from Pending and Confirmed to Shipped and Delivered.",
+  },
+  {
+    q: "How do I create a Shopy account?",
+    a: "Register using your email address and verify the 6-digit OTP code sent to your inbox, or sign in with Google.",
+  },
+];
 
 export default function HomePage() {
-  const { categories } = useStore();
+  const { categories, settings } = useStore();
   const [slides, setSlides] = useState([]);
   const [slideIdx, setSlideIdx] = useState(0);
   const [banners, setBanners] = useState([]);
@@ -41,9 +61,53 @@ export default function HomePage() {
 
   const primaryBanners = banners.filter((b) => b.section === "primary");
   const secondaryBanners = banners.filter((b) => b.section === "secondary");
+  const siteName = settings?.siteName || "Shopy";
+
+  const homeSchemas = [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: STORE_FAQS.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.a,
+        },
+      })),
+    },
+    ...(products.length > 0
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            name: "Popular Products",
+            itemListElement: products.map((p, idx) => ({
+              "@type": "ListItem",
+              position: idx + 1,
+              url: `${SITE_URL}/product/${p._id}`,
+              name: p.name,
+              image: toAbsoluteUrl(p.images?.[0]),
+            })),
+          },
+        ]
+      : []),
+  ];
 
   return (
     <div className="w-full px-4 sm:px-5 py-6 space-y-14">
+      <Seo
+        siteName={siteName}
+        canonical="/"
+        image={slides[0]?.image || "/media/hero_banner_bg.jpg"}
+        description={`Shop curated electronics, smartphones, laptops, fashion, watches, beauty, and home essentials at ${siteName}. Prices in INR (₹) with Razorpay, PayPal & Cash on Delivery across India.`}
+        jsonLd={homeSchemas}
+      />
+      {slides.length === 0 && (
+        <h1 className="sr-only">
+          {siteName} — Curated Electronics, Fashion &amp; Home Essentials in India
+        </h1>
+      )}
       {/* Hero Slider */}
       {slides.length > 0 && (
         <section className="relative rounded-2xl overflow-hidden bg-slate-900 aspect-[16/10] md:aspect-[21/9]">
@@ -269,6 +333,26 @@ export default function HomePage() {
           </div>
         </section>
       )}
+
+      {/* Store FAQ (GEO / Featured Snippets) */}
+      <section aria-labelledby="store-faq-heading" className="border-t border-slate-200 pt-10">
+        <div className="max-w-3xl">
+          <h2 id="store-faq-heading" className="text-xl sm:text-2xl font-display font-bold text-slate-900">
+            Frequently Asked Questions
+          </h2>
+          <p className="mt-1.5 text-sm text-slate-500">
+            Quick answers about shopping, payments, and order tracking at {siteName}.
+          </p>
+        </div>
+        <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+          {STORE_FAQS.map((item) => (
+            <div key={item.q} className="p-5 rounded-xl bg-slate-50 border border-slate-200">
+              <h3 className="text-sm font-display font-bold text-slate-900">{item.q}</h3>
+              <p className="mt-1.5 text-sm text-slate-600 leading-relaxed">{item.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* Blog Modal */}
       {activeBlog && (

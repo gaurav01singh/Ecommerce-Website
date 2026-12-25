@@ -4,6 +4,7 @@ import { Flame, SlidersHorizontal, Sparkles, Star, TrendingUp, X } from "lucide-
 import api from "../api/axios";
 import { useStore } from "../context/StoreContext";
 import ProductCard from "../components/ProductCard";
+import Seo, { SITE_URL, toAbsoluteUrl } from "../components/Seo";
 
 const TOPICS = [
   { label: "Top Rated 4★+", type: "rating", value: "4" },
@@ -17,7 +18,7 @@ const TOPICS = [
 ];
 
 export default function ProductListPage() {
-  const { categories } = useStore();
+  const { categories, settings } = useStore();
   const [searchParams, setSearchParams] = useSearchParams();
   const [selectedCats, setSelectedCats] = useState(() => {
     const c = searchParams.get("category");
@@ -157,8 +158,77 @@ export default function ProductListPage() {
     </div>
   );
 
+  const activeCatObj =
+    selectedCats.length === 1
+      ? categories.find((c) => c.slug === selectedCats[0])
+      : null;
+  const pageTitle = searchQuery
+    ? `Search results for "${searchQuery}"`
+    : activeCatObj
+      ? `${activeCatObj.name} Online`
+      : "All Products";
+  const pageDescription = searchQuery
+    ? `Browse products matching "${searchQuery}" on ${settings?.siteName || "Shopy"}.`
+    : activeCatObj
+      ? `Shop ${activeCatObj.name} online in India at ${settings?.siteName || "Shopy"}. Compare prices in INR (₹), customer ratings, and stock availability.`
+      : `Explore all products on ${settings?.siteName || "Shopy"} — smartphones, laptops, watches, fashion, beauty, and home essentials with Razorpay, PayPal & COD.`;
+  const canonicalPath =
+    activeCatObj && !searchQuery
+      ? `/products?category=${encodeURIComponent(activeCatObj.slug)}`
+      : "/products";
+  const listSchemas = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+        { "@type": "ListItem", position: 2, name: "Products", item: `${SITE_URL}/products` },
+        ...(activeCatObj
+          ? [
+              {
+                "@type": "ListItem",
+                position: 3,
+                name: activeCatObj.name,
+                item: `${SITE_URL}/products?category=${encodeURIComponent(activeCatObj.slug)}`,
+              },
+            ]
+          : []),
+      ],
+    },
+    ...(products.length > 0 && !searchQuery
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: pageTitle,
+            description: pageDescription,
+            url: `${SITE_URL}${canonicalPath}`,
+            mainEntity: {
+              "@type": "ItemList",
+              itemListElement: products.slice(0, 20).map((p, idx) => ({
+                "@type": "ListItem",
+                position: idx + 1,
+                url: `${SITE_URL}/product/${p._id}`,
+                name: p.name,
+                image: toAbsoluteUrl(p.images?.[0]),
+              })),
+            },
+          },
+        ]
+      : []),
+  ];
+
   return (
     <div className="w-full px-4 sm:px-5 py-6">
+      <Seo
+        title={pageTitle}
+        description={pageDescription}
+        canonical={canonicalPath}
+        image={activeCatObj?.image || products[0]?.images?.[0]}
+        siteName={settings?.siteName || "Shopy"}
+        noIndex={Boolean(searchQuery)}
+        jsonLd={listSchemas}
+      />
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-200">
         <div>
           <h1 className="text-2xl font-display font-bold text-slate-900">

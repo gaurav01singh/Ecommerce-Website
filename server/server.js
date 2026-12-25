@@ -14,6 +14,7 @@ import productRoutes from "./routes/product.routes.js";
 import cartRoutes from "./routes/cart.routes.js";
 import orderRoutes from "./routes/order.routes.js";
 import cmsRoutes from "./routes/cms.routes.js";
+import seoRoutes from "./routes/seo.routes.js";
 import { rateLimit } from "./middlewares/rateLimit.middleware.js";
 import { sendError } from "./utils/response.js";
 
@@ -67,6 +68,7 @@ app.use("/api/v1/products", productRoutes);
 app.use("/api/v1", cartRoutes);
 app.use("/api/v1/orders", orderRoutes);
 app.use("/api/v1", cmsRoutes);
+app.use("/", seoRoutes);
 
 app.use((err, _req, res, _next) => {
   console.error(err);
